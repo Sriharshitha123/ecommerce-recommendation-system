@@ -1,6 +1,6 @@
 # E-Commerce Recommendation & Candidate Ranking System
 
-BITS Pilani WILP ML Model Engineering Graded Assignment 1 — Option D.
+BITS Pilani Digital ML Model Engineering Graded Assignment 1 — Option D.
 
 ## Dataset
 Download Retailrocket's `events.csv` and place it at `data/raw/events.csv`. Dataset source: https://www.kaggle.com/retailrocket/ecommerce-dataset
